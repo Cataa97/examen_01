@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>FlorManía</title>
+  </head>
+  <body>
+    <div class="nav">
+      <span class="nav-logo">Flor<span class="logo-oscuro">Manía</span></span>
+      <ul class="nav-links">
+        <li><a href="#" id="enlace-flores">Envía Flores</a></li>
+        <li><a href="#">Nosotros</a></li>
+      </ul>
+      <button class="btn-logout" id="btn-sesion" onclick="alertaBienvenida()">
+        Iniciar Sesión
+      </button>
+    </div>
+
+    <div class="barra-categorias">
+      <ul class="categorias-links">
+        <li><a href="#">Girasoles</a></li>
+        <li><a href="#">Rosas</a></li>
+        <li><a href="#">Claveles</a></li>
+        <li><a href="#">Lirios</a></li>
+        <li><a href="#">Orquideas</a></li>
+        <li><a href="#">Margaritas</a></li>
+      </ul>
+    </div>
+
+    <div class="contenedor-principal">
+      <div class="seccion-destacada">
+        <h1>Flor del Mes</h1>
+        <img
+          src="https://services.meteored.com/img/article/flores-de-invierno-en-el-sur-de-chile-los-bulbos-que-resisten-el-frio-y-llenan-el-jardin-de-color-1752264872944_1280.jpeg
+"
+          alt="Flor del Mes"
+        />
+      </div>
+
+      <div class="seccion-productos">
+        <div class="productos-medio">
+          <h2>Mostrando mas de 50 Resultados</h2>
+          <a href="#">Ver más flores</a>
+        </div>
+
+        <div class="lista-productos">
+          <div class="tarjeta-producto">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-3y0r-xqSPEt4th_0Slg8CT8BZzHK5keLvjgo_Xz3sXi3drJRcLbXVdy6&s=10"
+              alt="Ramo de Rosas"
+            />
+            <p class="nombre-producto">Ramo de Rosas</p>
+            <div class="tarjeta-producto-footer">
+              <p class="precio-producto">$40.00</p>
+              <button
+                class="btn-comprar"
+                id="compra-rosas"
+                onclick="desaparecerBoton('compra-rosas')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+
+          <div class="tarjeta-producto">
+            <img
+              src="https://www.rosatel.cl/cdn/shop/files/Ramo30tulipanes-floresadomicilio-tulipanes-ramos-rosas-floresfrescas-floreriasantiago.png?v=1742213705&width=3024"
+              alt="Arreglo Tulipanes"
+            />
+            <p class="nombre-producto">Arreglo Tulipanes</p>
+            <div class="tarjeta-producto-footer">
+              <p class="precio-producto">$50.00</p>
+              <button
+                class="btn-comprar"
+                id="compra-tulipanes"
+                onclick="desaparecerBoton('compra-tulipanes')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+
+          <div class="tarjeta-producto">
+            <img
+              src="https://petale.pe/wp-content/uploads/2025/05/IMG_20250501_114805-scaled.jpg"
+              alt="Bouquet Lirios"
+            />
+            <p class="nombre-producto">Bouquet Lirios</p>
+            <div class="tarjeta-producto-footer">
+              <p class="precio-producto">$25.00</p>
+              <button
+                class="btn-comprar"
+                id="compra-lirios"
+                onclick="desaparecerBoton('compra-lirios')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
